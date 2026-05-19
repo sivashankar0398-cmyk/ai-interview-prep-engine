@@ -1,0 +1,30 @@
+# Local Environment Configurations (CRITICAL: Prevents leaking API keys)
+.env
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Local Model Adapters & Storage Artifacts
+adapters.safetensors
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Mac System Junk Files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Streamlit Local Caches
+.streamlit/
